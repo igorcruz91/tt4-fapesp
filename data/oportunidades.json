@@ -1,39 +1,13 @@
 {
   "source": "https://fapesp.br/oportunidades/mais-recentes/",
-  "scraped_at": "2026-12-01T01:43:46+00:00",
+  "scraped_at": "2026-12-02T10:38:16+00:00",
   "modalities": [
     "TT-IV",
     "TT-IV-A",
     "TT-V"
   ],
-  "count": 7,
+  "count": 5,
   "opportunities": [
-    {
-      "id": "9988",
-      "title": "Bolsa de TT-IV-A em Sensoriamento Remoto e Aprendizado de Máquina",
-      "modality": "TT-IV-A",
-      "area": "Agronomia",
-      "interdisciplinary": true,
-      "institution": "Manaíba.tech",
-      "city": "Campinas",
-      "deadline": "2026-11-30",
-      "deadline_display": "30/11/2026",
-      "summary": "Projeto “Plataforma Digital de Monitoramento e Inteligência Agroflorestal” com experimentos em Sistemas Agroflorestais (SAFs) comerciais, apoiado pela FAPESP por meio do Programa de Pesquisa Inovativa em Pequenas Empresas (PIPE) e realizado em parceria com a Rizoma Agroflorestal . O bolsista irá: analisar correlações entre índices espectrais de...",
-      "url": "https://fapesp.br/plataforma-digital-de-monitoramento-e-inteligencia-agroflorestal/9988/"
-    },
-    {
-      "id": "9975",
-      "title": "Bolsa de TT-V em Ciência da Computação",
-      "modality": "TT-V",
-      "area": "Ciência da Computação",
-      "interdisciplinary": false,
-      "institution": "A.C.Camargo Cancer Center",
-      "city": "São Paulo",
-      "deadline": "2026-11-30",
-      "deadline_display": "30/11/2026",
-      "summary": "Responsabilidades do bolsista de Treinamento Técnico nível cinco (TT-V): I. Prosseguir no desenvolvimento da plataforma web, incluindo a definição de requisitos de software; com foco na escalabilidade, segurança e usabilidade. II. Aprimorar a interface e o design da sala de situação e dos dashboards, assegurando...",
-      "url": "https://fapesp.br/plataforma-integrada-de-monitoramento-de-dados-oncologicos-do-estado-de-sao-paulo-integra-rhc-sp/9975/"
-    },
     {
       "id": "10007",
       "title": "Bolsa de TT-IV-A em Desenvolvimento Full-Stack",
